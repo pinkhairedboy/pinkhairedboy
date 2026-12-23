@@ -2,33 +2,35 @@
 
 # Hey, I'm Miro 👋
 
-**Senior Full-Stack Developer** · 9 years · Startups, enterprise, government - been everywhere
+**Full-stack engineer** · since 2016
 
-<sub>Called Pink because I dyed my hair pink once and it stuck</sub>
-
----
+<sub>Called Pink because I dyed my hair pink once and it stuck. Staying in Bali.</sub>
 
 </div>
 
-### 🔧 What I've Built
-
-🏗️ **Distributed systems**: Microservice architectures, Go APIs with SSE streaming, adaptive worker scaling, AWS (ECS Fargate, SQS, Redis, S3), Terraform/OpenTofu. Languages: Python, Go, TypeScript - whatever fits.
-
-⚡ **Low-level systems**: TCP/IP protocols, byte-level communication, microcontroller interfaces, DICOM medical imaging
-
-🏛️ **Government platforms**: Ministry of Health, Ministry of Finance. Oncology resource calculators, financial analysis automation, huge datasets, low-level SQL optimization for heavy recursive queries
-
-🏠 **Real estate tech**: Property valuation platforms, big data visualization, map clustering with thousands of pins, Vue.js, Laravel. Lived in the Netherlands, worked with US and EU teams
-
-📞 **VoIP & AI**: Real-time call systems, voice synthesis, conversation AI, LLM integrations
-
-🎨 **Frontend**: Vue, React, Nuxt, Next. Proud of my animations, care deeply about UX
-
 ---
 
-### 🧪 Pet Projects
+### Now
 
-[**pink-tools**](https://github.com/pink-tools): Remote dev via Telegram (Pink Agent), speech-to-text, TTS, cross-platform service orchestrator. Golang + Claude Code in my free time.
+<img src="logos/proptimize.png" width="20" height="20" align="top"> **[Proptimize](https://proptimize.ca)**, founding engineer. Type an address, see what you can build there and whether it pays off.
+
+<img src="logos/kate.png" width="20" height="20" align="top"> **KATE**. A framework for distilling human intent. If she wrote to you, that's my side project. It got out of hand.
+
+### Where I've been
+
+<img src="logos/tiiny.png" width="20" height="20" align="top"> **[Tiiny Host](https://tiiny.host)**, London. PDF-to-HTML service from scratch, AI in the editor, link tracking.
+
+<img src="logos/aloware.png" width="20" height="20" align="top"> **[Aloware](https://aloware.com)**, US. AI contact center: real-time calls, heavy SQL.
+
+<img src="logos/walker-dunlop.png" width="20" height="20" align="top"> **[Walker & Dunlop](https://www.walkerdunlop.com)**, Netherlands. Property valuation platform.
+
+🏛️ **Ministry of Health, Ministry of Finance**. Data collection across 86 regions, oncology calculator, market analysis.
+
+☢️ **Medical devices**. Interface of a radiation therapy machine: DICOM, TCP/IP.
+
+### What I work with
+
+Sorry, it's the AI era: any tools. My main skill is critical thinking now, I guess.
 
 ---
 
