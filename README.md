@@ -14,7 +14,7 @@
 
 <img src="logos/proptimize.png" width="20" height="20" align="top"> **[Proptimize](https://proptimize.ca)**, founding engineer. Type an address, see what you can build there and whether it pays off.
 
-<img src="logos/kate.png" width="20" height="20" align="top"> **KATE**. A framework for distilling human intent. If she wrote to you, that's my side project. It got out of hand.
+<img src="logos/kate.png" width="20" height="20" align="top"> **[KATE](https://kate.pinkhaired.com)**. A framework for distilling human intent. If she wrote to you, that's my side project. It got out of hand.
 
 ### Where I've been
 
